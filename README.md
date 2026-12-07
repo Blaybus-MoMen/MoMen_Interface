@@ -131,6 +131,8 @@ TZ=Asia/Seoul
 
 `docker-compose.yml` 에서는 `DB_HOST`, `DB_USERNAME`, `DB_PASSWORD`, `JWT_SECRET`, `OPENAI_API_KEY`, `MAIL_PASSWORD` 등을 읽어 MariaDB 및 외부 API에 연결합니다.
 
+> **`JWT_SECRET` 필수**: JWT 서명 키는 저장소에 커밋하지 않고 환경 변수 `JWT_SECRET`(최소 32자)으로 주입합니다. 기본/`dev`/`prod` 설정에는 기본값이 없어 미설정 시 애플리케이션이 시작되지 않으며, `local` 프로파일에만 개발용 기본값이 있습니다.
+
 #### 🔗 서비스 접근 (Docker 실행 시)
 
 | 서비스 | URL |
